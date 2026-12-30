@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="28" font-family="Arial" font-size="20">Traffic Light Controller Waveform</text>
+<text x="10" y="65" font-family="Arial" font-size="13">NS Green</text>
+<path d="M 130 38 L 223.5 38 L 223.5 60 L 376.5 60 L 376.5 38 L 461.5 38 L 461.5 60 L 682.5 60 L 682.5 38 L 767.5 38 L 767.5 60 L 881.4 60" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="10" y="113" font-family="Arial" font-size="13">NS Yellow</text>
+<path d="M 130 108 L 223.5 108 L 223.5 86 L 257.5 86 L 257.5 108 L 461.5 108 L 461.5 86 L 490.4 86 L 490.4 108 L 541.4 108 L 541.4 86 L 563.5 86 L 563.5 108 L 767.5 108 L 767.5 86 L 801.5 86 L 801.5 108 L 881.4 108" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="10" y="161" font-family="Arial" font-size="13">NS Red</text>
+<path d="M 130 156 L 257.5 156 L 257.5 134 L 376.5 134 L 376.5 156 L 563.5 156 L 563.5 134 L 682.5 134 L 682.5 156 L 881.4 156" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="10" y="209" font-family="Arial" font-size="13">EW Green</text>
+<path d="M 130 204 L 257.5 204 L 257.5 182 L 342.5 182 L 342.5 204 L 563.5 204 L 563.5 182 L 648.5 182 L 648.5 204 L 801.5 204 L 801.5 182 L 881.4 182" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="10" y="257" font-family="Arial" font-size="13">EW Yellow</text>
+<path d="M 130 252 L 342.5 252 L 342.5 230 L 376.5 230 L 376.5 252 L 648.5 252 L 648.5 230 L 682.5 230 L 682.5 252 L 881.4 252" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="10" y="305" font-family="Arial" font-size="13">EW Red</text>
+<path d="M 130 278 L 257.5 278 L 257.5 300 L 376.5 300 L 376.5 278 L 563.5 278 L 563.5 300 L 682.5 300 L 682.5 278 L 801.5 278 L 801.5 300 L 881.4 300" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="10" y="353" font-family="Arial" font-size="13">Emergency</text>
+<path d="M 130 348 L 490.4 348 L 490.4 326 L 541.4 326 L 541.4 348 L 881.4 348" fill="none" stroke="#1565c0" stroke-width="2"/>
+</svg>
